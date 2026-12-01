@@ -25,6 +25,14 @@
             "website": "https://adventofcode.com"
         },
         {
+            "name": "Angler Almanac",
+            "github": "https://github.com/EduardaSRBastos/angler-almanac",
+            "description": "Practical fishing guide with top spots, tides, seasons, rigs, knots, checklist, and recreational fishing rules in Portugal.",
+            "image": "https://raw.githubusercontent.com/EduardaSRBastos/angler-almanac/main/assets/images/preview.png",
+            "technology": "CSS, HTML, JavaScript",
+            "website": "https://eduardasrbastos.github.io/angler-almanac/"
+        },
+        {
             "name": "Assembly 2020",
             "github": "https://github.com/EduardaSRBastos/Assembly-2020",
             "description": "Assembly School Exercises",
@@ -233,6 +241,14 @@
             "website": "https://eduardasrbastos.github.io/malassezia-checker/"
         },
         {
+            "name": "Mulesoft Developer Ii",
+            "github": "https://github.com/EduardaSRBastos/mulesoft-developer-ii",
+            "description": "Study guide and practice questions for the Salesforce Certified MuleSoft Developer 2 exam.",
+            "image": null,
+            "technology": null,
+            "website": null
+        },
+        {
             "name": "My Essential Toolbox",
             "github": "https://github.com/EduardaSRBastos/my-essential-toolbox",
             "description": "A collection of essential digital tools designed to assist with everyday tasks.",
@@ -247,6 +263,16 @@
             "image": "https://raw.githubusercontent.com/EduardaSRBastos/my-projects/main/assets/images/preview.png",
             "technology": "CSS, HTML, JavaScript, Python",
             "website": "https://eduardasrbastos.github.io/my-projects/"
+        }
+    ],
+    "O": [
+        {
+            "name": "Overwatch Perks",
+            "github": "https://github.com/EduardaSRBastos/overwatch-perks",
+            "description": "A quick guide to Overwatch hero perks.",
+            "image": "https://raw.githubusercontent.com/EduardaSRBastos/overwatch-perks/main/assets/images/preview.png",
+            "technology": "CSS, HTML, JavaScript",
+            "website": "https://eduardasrbastos.github.io/overwatch-perks/"
         }
     ],
     "P": [

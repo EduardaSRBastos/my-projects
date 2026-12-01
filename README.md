@@ -82,7 +82,7 @@ This ensures your project list in the README and website JSON is always synchron
 
 ## Projects
 
-[A](#A) - [C](#C) - [D](#D) - [E](#E) - [F](#F) - [H](#H) - [J](#J) - [L](#L) - [M](#M) - [P](#P) - [R](#R) - [S](#S) - [U](#U) - [V](#V) - [W](#W)
+[A](#A) - [C](#C) - [D](#D) - [E](#E) - [F](#F) - [H](#H) - [J](#J) - [L](#L) - [M](#M) - [O](#O) - [P](#P) - [R](#R) - [S](#S) - [U](#U) - [V](#V) - [W](#W)
 
 <a id="A"></a>
 
@@ -93,6 +93,10 @@ This ensures your project list in the README and website JSON is always synchron
 - [**Advent Of Code 2024:**](https://github.com/EduardaSRBastos/advent-of-code-2024) Dataweave Edition
 
 - [**Advent Of Code 2025:**](https://github.com/EduardaSRBastos/advent-of-code-2025) JavaScript Edition
+
+- [**Angler Almanac:**](https://github.com/EduardaSRBastos/angler-almanac) Practical fishing guide with top spots, tides, seasons, rigs, knots, checklist, and recreational fishing rules in Portugal.
+
+![Preview Image](https://raw.githubusercontent.com/EduardaSRBastos/angler-almanac/main/assets/images/preview.png)
 
 - [**Assembly 2020:**](https://github.com/EduardaSRBastos/Assembly-2020) Assembly School Exercises
 
@@ -180,6 +184,8 @@ This ensures your project list in the README and website JSON is always synchron
 
 ![Preview Image](https://raw.githubusercontent.com/EduardaSRBastos/malassezia-checker/refs/heads/main/assets/images/preview.png)
 
+- [**Mulesoft Developer Ii:**](https://github.com/EduardaSRBastos/mulesoft-developer-ii) Study guide and practice questions for the Salesforce Certified MuleSoft Developer 2 exam.
+
 - [**My Essential Toolbox:**](https://github.com/EduardaSRBastos/my-essential-toolbox) A collection of essential digital tools designed to assist with everyday tasks.
 
 ![Preview Image](https://github.com/user-attachments/assets/995811cf-f845-48ad-82a6-3fd6ef3adb32)
@@ -187,6 +193,14 @@ This ensures your project list in the README and website JSON is always synchron
 - [**My Projects:**](https://github.com/EduardaSRBastos/my-projects) A directory website that lists my GitHub projects.
 
 ![Preview Image](https://raw.githubusercontent.com/EduardaSRBastos/my-projects/main/assets/images/preview.png)
+
+<a id="O"></a>
+
+### O
+
+- [**Overwatch Perks:**](https://github.com/EduardaSRBastos/overwatch-perks) A quick guide to Overwatch hero perks.
+
+![Preview Image](https://raw.githubusercontent.com/EduardaSRBastos/overwatch-perks/main/assets/images/preview.png)
 
 <a id="P"></a>
 
