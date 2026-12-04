@@ -25,6 +25,14 @@
             "website": "https://adventofcode.com"
         },
         {
+            "name": "Advent Of Code 2026",
+            "github": "https://github.com/EduardaSRBastos/advent-of-code-2026",
+            "description": "Advent of Code 2026 - JavaScript Edition",
+            "image": null,
+            "technology": "JavaScript",
+            "website": "https://adventofcode.com"
+        },
+        {
             "name": "Angler Almanac",
             "github": "https://github.com/EduardaSRBastos/angler-almanac",
             "description": "Practical fishing guide with top spots, tides, seasons, rigs, knots, checklist, and recreational fishing rules in Portugal.",
