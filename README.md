@@ -94,6 +94,8 @@ This ensures your project list in the README and website JSON is always synchron
 
 - [**Advent Of Code 2025:**](https://github.com/EduardaSRBastos/advent-of-code-2025) JavaScript Edition
 
+- [**Advent Of Code 2026:**](https://github.com/EduardaSRBastos/advent-of-code-2026) Advent of Code 2026 - JavaScript Edition
+
 - [**Angler Almanac:**](https://github.com/EduardaSRBastos/angler-almanac) Practical fishing guide with top spots, tides, seasons, rigs, knots, checklist, and recreational fishing rules in Portugal.
 
 ![Preview Image](https://raw.githubusercontent.com/EduardaSRBastos/angler-almanac/main/assets/images/preview.png)
